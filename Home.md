@@ -23,7 +23,8 @@ NoSQL은 MongoDB, Casandra가 있다. Cache system으로는 Redis가 있다.
 
 Sacle out은 더 높은 성능을 제공할 수 있으며, 안정적이고, 높은 가용성을 지니고 있다. 대규모 트래픽을 처리하는 애플리케이션에 적합하다.
 
-## 프로젝트 설명
+## 🔍 프로젝트 설명
+![db-clustering drawio](https://github.com/OckJuWon0831/db-clustering/assets/114837587/c0425d16-b840-4c5e-bd5a-3e7b48c445e2)
 
 1. Stateless 웹 계층을 위한 아키텍쳐 설계 및 구현
 
@@ -33,22 +34,22 @@ Sacle out은 더 높은 성능을 제공할 수 있으며, 안정적이고, 높�
 3. 사용자의 상태 정보를 담당할 shared storage로, Redis를 사용한다.
 
 ## 📚 Stack
-- Language
+### - Language
 > Java
 
-- Web Framework
+### - Web Framework
 > Spring(Boot)
 
-- Web MVC library 
+### - Web MVC library 
 > Spring Web MVC
 
-- DB
+### - DB
 > MySQl 8.1.0 (InnoDB)
 
-- DataBase Library 
+### - DB Library 
 > JDBC, Spring Data JPA, QueryDsl
 
-- Cache system DB
-> Redis latest
+### - Cache system 
+> Redis
 
 

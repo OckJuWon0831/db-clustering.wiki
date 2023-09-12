@@ -24,11 +24,11 @@ NoSQL은 MongoDB, Casandra가 있다. Cache system으로는 Redis가 있다.
 Sacle out은 더 높은 성능을 제공할 수 있으며, 안정적이고, 높은 가용성을 지니고 있다. 대규모 트래픽을 처리하는 애플리케이션에 적합하다.
 
 ## 🔍 프로젝트 설명
-![db-clustering drawio](https://github.com/OckJuWon0831/db-clustering/assets/114837587/c0425d16-b840-4c5e-bd5a-3e7b48c445e2)
+![db-clustering drawio](https://github.com/OckJuWon0831/db-clustering/assets/114837587/da3bc951-21f9-4bdc-b660-e6a2071a6c44)
 
 1. Stateless 웹 계층을 위한 아키텍쳐 설계 및 구현
 
-2. DB clustering을 위한 Master - slave 아키텍쳐
+2. DB replication을 위한 Master - slave 아키텍쳐
   > - MySQL을 AWS RDS에 배포 후, replicate하여, Read operation 만을 전담할 slave server와 분리한다.
 
 3. 사용자의 상태 정보를 담당할 shared storage로, Redis를 사용한다.
